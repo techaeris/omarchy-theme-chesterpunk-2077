@@ -1,11 +1,11 @@
-// CHESTER_PUNK 2077 — Night City Asymmetric Side-Rail HUD Lockscreen
+// CHESTER_PUNK 2077 — MeteoraGlitch — Night City Asymmetric Side-Rail HUD Lockscreen
 // Built for Omarchy Lockscreen Explorer (io.github.sirjul1337.lock-explorer).
 // Leaves the center and right wallpaper focal art completely unobstructed while
 // anchoring a gritty Night City telemetry rail along the bottom-left with a
 // Neon Yellow (#FDF500) -> Hyper Magenta (#CB1DCD) -> Electric Cyan (#37EBF3)
 // vertical spine, Blood Red (#710000) secondary framing, and live weather.
 // Edit here or with:
-//   omarchy-shell lock editDesign my-nightcityhud
+//   omarchy-shell lock editDesign my-meteoraglitch
 import QtQuick
 import QtQuick.Effects
 import Quickshell

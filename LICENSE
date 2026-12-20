@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Techaeris
+Copyright (c) 2026 Alex Hernandez / Techaeris
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -25,16 +25,21 @@ SOFTWARE.
 Scope:
 This MIT License applies to the entire CHESTER_PUNK 2077 theme repository,
 including all theme configurations (`colors.toml`, `shell.toml`, `waybar.css`,
-`gtk.css`, `btop.theme`, `chromium.theme`, `icons.theme`, `strata.toml`,
-`vencord.theme.css`), scripts (`install.sh`, `scripts/generate-wallpapers.py`,
-`scripts/adapt-wallpapers.sh`), hooks (`hooks/60-gtk-css-sync`), the
-`ChesterPunk` dual XCursor/Hyprcursor builder and cursor pack (`cursors/`),
-Lockscreen Explorer QML presets (`lock-designs/`), Fastfetch layout
-(`fastfetch/`), custom ASCII screensaver (`screensaver/`), documentation,
-preview assets, and the 15 custom framed 2880x1800 tribute wallpapers
-(`backgrounds/`).
+`gtk.css`, `btop.theme`, `chromium.theme`, `icons.theme`, `cursor.theme`,
+`strata.toml`, `vencord.theme.css`), scripts (`install.sh`,
+`scripts/generate-wallpapers.py`, `scripts/adapt-wallpapers.sh`), hooks
+(`hooks/60-gtk-css-sync`), the `ChesterPunk` dual XCursor/Hyprcursor builder
+and cursor pack (`cursors/`), Lockscreen Explorer QML presets
+(`lock-designs/HybridTheory.qml`, `lock-designs/MeteoraGlitch.qml`), Fastfetch
+layout (`fastfetch/`), custom ASCII screensaver (`screensaver/`),
+documentation, preview assets, all retro-cyber vector framing, and the 13
+original custom-generated 2880x1800 tribute wallpapers (`backgrounds/`
+Plates 01–10 and 12–14). Base source artwork for adapted Plates 11 and 15
+remains the property of its respective original artists (see `CREDITS.md`)
+and is excluded from this MIT License.
 
 Tribute Note:
 CHESTER_PUNK 2077 is a fan-made artistic tribute to Chester Bennington,
-Linkin Park, and Cyberpunk 2077 Night City aesthetics. Not affiliated with
-or endorsed by Linkin Park, Warner Records, or CD PROJEKT RED.
+Linkin Park, and Cyberpunk 2077 Night City aesthetics (concept and Coolors
+Cyberpunk 2077 palette inspired by @TheLinuxITGuy). Not affiliated with or
+endorsed by Linkin Park, Warner Records, or CD PROJEKT RED.

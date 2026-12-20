@@ -1,11 +1,11 @@
-// CHESTER_PUNK 2077 — Centered Neon HUD & Broken-Hex Lockscreen
+// CHESTER_PUNK 2077 — HybridTheory — Centered Neon HUD & Broken-Hex Lockscreen
 // Built for Omarchy Lockscreen Explorer (io.github.sirjul1337.lock-explorer).
 // Features the active CHESTER_PUNK 2077 wallpaper beneath a moody Raisin Black
 // (#272932) cyber-scrim, a centered Neon Yellow (#FDF500) clock with Electric
 // Cyan (#37EBF3) & Glitch Magenta (#CB1DCD) chromatic framing, Blood Red
 // (#710000) secondary brackets, and an animated broken-hexagon cyber halo.
 // Edit here or with:
-//   omarchy-shell lock editDesign my-chestercenter
+//   omarchy-shell lock editDesign my-hybridtheory
 import QtQuick
 import QtQuick.Effects
 import Quickshell
