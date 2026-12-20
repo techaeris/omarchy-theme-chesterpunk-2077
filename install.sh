@@ -28,11 +28,17 @@ fi
 mkdir -p "$THEME_DEST/backgrounds"
 
 # Copy core Omarchy 4.6 native theme files (zero .lua or terminal config overrides)
-for f in colors.toml shell.toml btop.theme chromium.theme icons.theme gtk.css waybar.css strata.toml preview.png; do
+for f in colors.toml shell.toml btop.theme chromium.theme icons.theme cursor.theme gtk.css waybar.css strata.toml preview.png; do
   if [[ -f "$SCRIPT_DIR/$f" ]]; then
     cp "$SCRIPT_DIR/$f" "$THEME_DEST/$f"
   fi
 done
+
+# Copy bundled Fastfetch layout into theme directory for theme-set hooks
+if [[ -d "$SCRIPT_DIR/fastfetch" ]]; then
+  mkdir -p "$THEME_DEST/fastfetch"
+  cp "$SCRIPT_DIR/fastfetch/"* "$THEME_DEST/fastfetch/"
+fi
 
 # Copy all 15 native 2880x1800 framed WebP wallpapers
 for img in "$SCRIPT_DIR/backgrounds/"*; do
