@@ -1,0 +1,57 @@
+/* CHESTER_PUNK 2077 — GTK 3 & GTK 4 Cyber-Concrete Palette */
+@define-color background #272932;
+@define-color dark_surface #1b1d24;
+@define-color shadow_surface #13141a;
+@define-color raised_surface #343745;
+@define-color selection_plum #3d2846;
+@define-color blood_red #710000;
+@define-color foreground #d1c5c0;
+@define-color bright_foreground #efe7e3;
+@define-color concrete_dust #8e868c;
+@define-color neon_yellow #fdf500;
+@define-color bright_yellow #fff966;
+@define-color keppel_cyan #1ac5b0;
+@define-color electric_cyan #37ebf3;
+@define-color neural_purple #9370db;
+@define-color glitch_pink #e455ae;
+@define-color hyper_magenta #cb1dcd;
+@define-color crimson_red #e34b5c;
+@define-color bright_crimson #ff6e7e;
+@define-color cyber_green #39d98a;
+
+@define-color window_bg_color @background;
+@define-color window_fg_color @foreground;
+@define-color view_bg_color @background;
+@define-color view_fg_color @foreground;
+@define-color sidebar_bg_color @dark_surface;
+@define-color sidebar_fg_color @foreground;
+@define-color headerbar_bg_color @dark_surface;
+@define-color headerbar_fg_color @bright_foreground;
+@define-color headerbar_border_color alpha(@blood_red, 0.92);
+@define-color card_bg_color @dark_surface;
+@define-color card_fg_color @foreground;
+@define-color popover_bg_color @dark_surface;
+@define-color popover_fg_color @foreground;
+@define-color dialog_bg_color @background;
+@define-color dialog_fg_color @foreground;
+
+@define-color accent_bg_color @neon_yellow;
+@define-color accent_fg_color @shadow_surface;
+@define-color accent_color @neon_yellow;
+@define-color destructive_bg_color @blood_red;
+@define-color destructive_fg_color @bright_foreground;
+@define-color success_bg_color @keppel_cyan;
+@define-color success_fg_color @shadow_surface;
+@define-color warning_bg_color @neon_yellow;
+@define-color warning_fg_color @shadow_surface;
+@define-color error_bg_color @crimson_red;
+@define-color error_fg_color @shadow_surface;
+
+@define-color theme_fg_color @foreground;
+@define-color theme_text_color @foreground;
+@define-color theme_bg_color @background;
+@define-color theme_base_color @background;
+@define-color theme_selected_bg_color @selection_plum;
+@define-color theme_selected_fg_color @neon_yellow;
+@define-color insensitive_fg_color @concrete_dust;
+@define-color borders alpha(@blood_red, 0.85);

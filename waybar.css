@@ -1,0 +1,18 @@
+/* CHESTER_PUNK 2077 — Cyber Concrete & High-Voltage Neon Waybar Palette */
+@define-color background #1b1d24;
+@define-color surface #272932;
+@define-color raised #343745;
+@define-color selection #3d2846;
+@define-color foreground #d1c5c0;
+@define-color bright_foreground #efe7e3;
+@define-color accent #fdf500;
+@define-color accent_bright #fff966;
+@define-color accent_secondary #37ebf3;
+@define-color keppel #1ac5b0;
+@define-color purple #9370db;
+@define-color pink #e455ae;
+@define-color magenta #cb1dcd;
+@define-color blood_red #710000;
+@define-color muted #8e868c;
+@define-color critical #ff6e7e;
+@define-color border #710000;

@@ -1,0 +1,21 @@
+# CHESTER_PUNK 2077 — Custom Strata File Manager Dark Palette
+# Strata follows Omarchy live via ~/.config/strata/settings.toml (mode = "omarchy"),
+# and this standalone palette registers "CHESTER_PUNK 2077" in Strata's Your Themes library.
+
+[[themes]]
+id = "chesterpunk-2077"
+name = "CHESTER_PUNK 2077"
+background = "#272932"
+surface = "#1b1d24"
+text = "#d1c5c0"
+accent = "#fdf500"
+danger = "#e34b5c"
+muted = "#343745"
+highlight = "#3d2846"
+border = "#710000"
+dim_text = "#8e868c"
+syntax_keyword = "#e455ae"
+syntax_string = "#1ac5b0"
+syntax_constant = "#fdf500"
+syntax_type = "#37ebf3"
+syntax_preprocessor = "#9370db"

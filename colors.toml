@@ -1,0 +1,81 @@
+# CHESTER_PUNK 2077 (`chesterpunk-2077`) — Omarchy 4.6+ Dark Theme Palette
+# A tribute to Chester Bennington / Linkin Park fused with Cyberpunk 2077 Night City
+# Built natively on Omarchy 4.6's colors.toml template engine • built by TECHAERIS
+#
+# Core Palette:
+#   Backgrounds: Raisin Black / Dusty Cyber Concrete (#272932), Deep Alley Concrete (#1b1d24),
+#                Night City Shadow (#13141a), Overpass Concrete (#343745), Glitch Plum Sel (#3d2846)
+#   Typography:  Pale Silver / Ash Bone (#d1c5c0), Warm Bone Highlight (#efe7e3), Concrete Dust (#8e868c)
+#   Accents:     Neon Yellow (#fdf500), Keppel / Electric Cyan (#1ac5b0 / #37ebf3),
+#                Neural Purple / Glitch Pink / Hyper Magenta (#9370db / #e455ae / #cb1dcd),
+#                Blood Red Grit & Secondary Borders (#710000) with legible Crimson text (#e34b5c / #ff6e7e)
+
+mode = "dark"
+
+# Core Accents & Surfaces
+accent = "#fdf500"
+accent_secondary = "#37ebf3"
+icon_mark = "#fdf500"
+cursor = "#fdf500"
+selection = "#3d2846"
+selection_background = "#3d2846"
+selection_foreground = "#efe7e3"
+muted = "#8e868c"
+
+# Boot Splash & Login Accents
+splash_accent = "#fdf500"
+splash_foreground = "#d1c5c0"
+
+# Backgrounds (Raisin Black / Dusty Dark Cyber Concrete)
+background = "#272932"
+dark_surface = "#1b1d24"
+dark_background = "#1b1d24"
+darker_background = "#13141a"
+lighter_background = "#343745"
+
+# Foregrounds (Pale Silver / Ash Bone White — 8.60:1 WCAG AAA on #272932)
+foreground = "#d1c5c0"
+dark_foreground = "#8e868c"
+light_foreground = "#dfd5d0"
+bright_foreground = "#efe7e3"
+
+# Hyprland & Shell Active/Inactive Borders
+# Active: Neon Yellow -> Hyper Magenta -> Electric Cyan (45deg)
+# Inactive / Secondary: Blood Red (#710000)
+hyprland_active_border = "rgba(fdf500ee) rgba(cb1dcdee) rgba(37ebf3ee) 45deg"
+hyprland_inactive_border = "rgba(710000cc)"
+
+# Semantic Colors (WCAG contrast verified on #272932)
+red = "#e34b5c"
+green = "#39d98a"
+yellow = "#fdf500"
+orange = "#ff9233"
+blue = "#9370db"
+magenta = "#cb1dcd"
+cyan = "#1ac5b0"
+brown = "#c2855e"
+
+bright_red = "#ff6e7e"
+bright_green = "#63f0aa"
+bright_yellow = "#fff966"
+bright_blue = "#b094f2"
+bright_magenta = "#e455ae"
+bright_cyan = "#37ebf3"
+
+# Standard 16-Color ANSI Palette (CHESTER_PUNK 2077 Specification)
+color0 = "#272932"
+color1 = "#e34b5c"
+color2 = "#39d98a"
+color3 = "#fdf500"
+color4 = "#9370db"
+color5 = "#cb1dcd"
+color6 = "#1ac5b0"
+color7 = "#d1c5c0"
+color8 = "#343745"
+color9 = "#ff6e7e"
+color10 = "#63f0aa"
+color11 = "#fff966"
+color12 = "#b094f2"
+color13 = "#e455ae"
+color14 = "#37ebf3"
+color15 = "#efe7e3"

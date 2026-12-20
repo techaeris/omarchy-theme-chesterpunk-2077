@@ -1,0 +1,98 @@
+# CHESTER_PUNK 2077 — btop Theme
+# Raisin Black (#272932), Deep Alley Concrete (#1b1d24), Night City Shadow (#13141a),
+# Blood Red Grit (#710000), Neon Yellow (#fdf500), Keppel/Electric Cyan (#1ac5b0 / #37ebf3),
+# Glitch Purple/Pink/Magenta (#9370db / #e455ae / #cb1dcd), Ash Bone (#d1c5c0).
+
+# Main background
+theme[main_bg]="#272932"
+
+# Main text color
+theme[main_fg]="#d1c5c0"
+
+# Title color for boxes
+theme[title]="#fdf500"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#37ebf3"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#3d2846"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#fdf500"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#8e868c"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#efe7e3"
+
+# Background color of the percentage meters
+theme[meter_bg]="#1b1d24"
+
+# Misc colors for processes box
+theme[proc_misc]="#e455ae"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#fdf500"
+theme[mem_box]="#1ac5b0"
+theme[net_box]="#37ebf3"
+theme[proc_box]="#9370db"
+
+# Box divider line and small boxes line color
+theme[div_line]="#710000"
+
+# Temperature graph color (Electric Cyan -> Neon Yellow -> Crimson/Blood Red)
+theme[temp_start]="#37ebf3"
+theme[temp_mid]="#fdf500"
+theme[temp_end]="#e34b5c"
+
+# CPU graph colors (Neon Yellow -> Glitch Pink -> Hyper Magenta)
+theme[cpu_start]="#fdf500"
+theme[cpu_mid]="#e455ae"
+theme[cpu_end]="#cb1dcd"
+
+# Mem/Disk free meter (Keppel -> Electric Cyan -> Acid Mint)
+theme[free_start]="#1ac5b0"
+theme[free_mid]="#37ebf3"
+theme[free_end]="#63f0aa"
+
+# Mem/Disk cached meter (Neural Purple -> Glitch Pink -> Electric Cyan)
+theme[cached_start]="#9370db"
+theme[cached_mid]="#e455ae"
+theme[cached_end]="#37ebf3"
+
+# Mem/Disk available meter (Keppel -> Neural Purple -> Neon Yellow)
+theme[available_start]="#1ac5b0"
+theme[available_mid]="#9370db"
+theme[available_end]="#fdf500"
+
+# Mem/Disk used meter (Hyper Magenta -> Glitch Pink -> Crimson Red)
+theme[used_start]="#cb1dcd"
+theme[used_mid]="#e455ae"
+theme[used_end]="#e34b5c"
+
+# Download graph colors (Keppel -> Electric Cyan -> Neon Yellow)
+theme[download_start]="#1ac5b0"
+theme[download_mid]="#37ebf3"
+theme[download_end]="#fdf500"
+
+# Upload graph colors (Neural Purple -> Hyper Magenta -> Glitch Pink)
+theme[upload_start]="#9370db"
+theme[upload_mid]="#cb1dcd"
+theme[upload_end]="#e455ae"
+
+# Process box color gradient
+theme[process_start]="#37ebf3"
+theme[process_mid]="#fdf500"
+theme[process_end]="#e455ae"
+
+# Graph gradient colors (Shadow -> Raisin Black -> Blood Red -> Neon Spectrum)
+theme[gradient_color_0]="#13141a"
+theme[gradient_color_1]="#272932"
+theme[gradient_color_2]="#710000"
+theme[gradient_color_3]="#9370db"
+theme[gradient_color_4]="#1ac5b0"
+theme[gradient_color_5]="#37ebf3"
+theme[gradient_color_6]="#fdf500"
+theme[gradient_color_7]="#e455ae"

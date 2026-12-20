@@ -1,0 +1,128 @@
+# CHESTER_PUNK 2077 — Omarchy 4.6 Shell Theme (Bar, Launcher, Menus, Notifications, Lockscreen, OSD)
+# Raisin Black / Dusty Cyber Concrete (#272932 & #1b1d24), Pale Silver / Ash Bone (#d1c5c0),
+# Neon Yellow (#fdf500) primary highlight & clock, Blood Red (#710000) secondary/grit borders,
+# Electric Cyan / Keppel (#37ebf3 / #1ac5b0) telemetry, and Glitch Purple/Magenta/Pink
+# (#9370db / #cb1dcd / #e455ae) active accents.
+
+[bar]
+background       = "#1b1d24"
+background-alpha = 0.96
+text             = "#d1c5c0"
+active           = "#fdf500"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "rgba(fdf500ee) rgba(cb1dcdee) rgba(37ebf3ee) 45deg"
+active-border-foreground = "rgba(fdf500ee) rgba(37ebf3ee) 45deg"
+
+[controls]
+normal-color        = "#d1c5c0"
+normal-fill-alpha   = 0.06
+normal-border       = "#710000"
+normal-border-width = 1
+normal-border-alpha = 0.85
+
+hover-cursor-color        = "#efe7e3"
+hover-cursor-fill-alpha   = 0.12
+hover-cursor-border       = "#37ebf3"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.82
+
+focus-color        = "#fdf500"
+focus-fill-alpha   = 0.14
+focus-border       = "#fdf500"
+focus-border-width = 1
+focus-border-alpha = 0.92
+
+selected-color        = "#3d2846"
+selected-fill-alpha   = 0.92
+selected-border       = "#fdf500"
+selected-border-width = 1
+selected-border-alpha = 0.90
+
+pressed-fill-alpha   = 0.26
+selection-fill-alpha = 0.56
+
+[popups]
+background       = "#1b1d24"
+background-alpha = 0.97
+text             = "#d1c5c0"
+border           = "hyprland.active-border"
+border-alpha     = 0.96
+
+[tooltip]
+background       = "#13141a"
+background-alpha = 0.98
+text             = "#efe7e3"
+border           = "hyprland.active-border-foreground"
+border-alpha     = 0.92
+
+[notifications]
+background       = "#272932"
+background-alpha = 0.97
+text             = "#d1c5c0"
+border           = "hyprland.active-border"
+border-alpha     = 0.94
+countdown        = "#37ebf3"
+
+[launcher]
+background                = "#272932"
+background-alpha          = 0.97
+text                      = "#d1c5c0"
+border                    = "hyprland.active-border"
+border-alpha              = 0.98
+scrim                     = "#13141a"
+scrim-alpha               = 0.78
+selected-background       = "#3d2846"
+selected-background-alpha = 0.94
+selected-text             = "#fdf500"
+selected-border           = "#e455ae"
+selected-border-alpha     = 0.92
+
+[menu]
+background                = "#272932"
+background-alpha          = 0.97
+text                      = "#d1c5c0"
+border                    = "hyprland.active-border-foreground"
+border-alpha              = 0.95
+scrim                     = "#13141a"
+scrim-alpha               = 0.78
+selected-background       = "#3d2846"
+selected-background-alpha = 0.94
+selected-text             = "#efe7e3"
+selected-border           = "#37ebf3"
+selected-border-alpha     = 0.88
+
+[polkit]
+background       = "#1b1d24"
+background-alpha = 0.98
+text             = "#d1c5c0"
+text-error       = "#ff6e7e"
+border           = "hyprland.active-border"
+border-error     = "#710000"
+border-alpha     = 0.96
+scrim            = "#13141a"
+scrim-alpha      = 0.84
+accent           = "#fdf500"
+
+[lock]
+background       = "#1b1d24"
+background-alpha = 0.92
+text             = "#efe7e3"
+placeholder      = "#8e868c"
+text-error       = "#ff6e7e"
+border           = "rgba(fdf500ee) rgba(710000ee) rgba(37ebf3ee) 45deg"
+border-active    = "hyprland.active-border"
+border-error     = "#710000"
+border-alpha     = 0.96
+selection        = "#fdf500"
+selection-alpha  = 0.36
+
+[image-picker]
+text                    = "#d1c5c0"
+selected-border         = "#fdf500"
+selected-border-alpha   = 1.0
+unselected-border       = "#710000"
+unselected-border-alpha = 0.85
