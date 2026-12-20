@@ -86,11 +86,11 @@ PLATES: list[PlateSpec] = [
     PlateSpec(8,  "plate-08", "08-crawling-in-the-wires", "CRAWLING IN THE WIRES", "NEURAL PATCH CONDUITS  •  NEON URBAN CONCRETE",       "NEURAL NET",         NEURAL_PURPLE),
     PlateSpec(9,  "plate-09", "09-one-step-closer",       "ONE STEP CLOSER",       "HIGH-VOLTAGE SUBSTATION  •  HAZARD STENCIL GRIT",     "HIGH VOLTAGE",       NEON_YELLOW),
     PlateSpec(10, "plate-10", "10-from-zero-horizon",     "FROM ZERO HORIZON",     "NIGHT CITY DAWN VISTA  •  RAIN-STREAKED SCAFFOLDING", "FROM ZERO",          GLITCH_PINK),
-    PlateSpec(11, "plate-11", "11-breaking-the-habit",    "BREAKING THE HABIT",    "ANIME-CYBERPUNK ALLEYWAY  •  DRIPPING STENCIL ART",   "METEORA",            ELECTRIC_CYAN, grade_strength=0.30, overlay_mode="none"),
+    PlateSpec(11, "plate-11", "11-breaking-the-habit",    "BREAKING THE HABIT",    "ANIME-CYBERPUNK ALLEYWAY  •  DRIPPING STENCIL ART",   "METEORA",            ELECTRIC_CYAN),
     PlateSpec(12, "plate-12", "12-chess-piece-rebel",     "CHESS PIECE REBEL",     "ROOFTOP STENCIL TRIBUTE  •  CYBERNETIC KING LEDGE",   "MINUTES TO MIDNIGHT", NEON_YELLOW),
     PlateSpec(13, "plate-13", "13-hybrid-theory-graffiti","HYBRID THEORY GRAFFITI","URBAN STREET MURAL  •  WINGS, BARCODE & SPLATTER",    "STREET MURAL",       NEON_YELLOW),
     PlateSpec(14, "plate-14", "14-faint-scanline",        "FAINT SCANLINE",        "RETRO-FUTURISTIC CRT STATION  •  OSCILLOSCOPE HUD",   "METEORA",            KEPPEL_CYAN),
-    PlateSpec(15, "plate-15", "15-night-city-rebellion",  "NIGHT CITY REBELLION",  "PANORAMIC MEGASTRUCTURES  •  2077 UNDERGROUND",       "NIGHT CITY 2077",    HYPER_MAGENTA, grade_strength=0.26, overlay_mode="none"),
+    PlateSpec(15, "plate-15", "15-night-city-rebellion",  "NIGHT CITY REBELLION",  "PANORAMIC MEGASTRUCTURES  •  2077 UNDERGROUND",       "NIGHT CITY 2077",    HYPER_MAGENTA),
 ]
 
 

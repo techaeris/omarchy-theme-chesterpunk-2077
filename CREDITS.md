@@ -6,9 +6,9 @@
 
 - **Theme Concept & Coolors Cyberpunk 2077 Palette:** **@TheLinuxITGuy** (`#272932`, `#710000`, `#FDF500`, `#1AC5B0`, `#37EBF3`, `#9370DB`, `#E455AE`, `#CB1DCD`, `#D1C5C0`)
 
-## 15-Plate Wallpaper Suite (`2880×1800` Framed WebP)
+## 15-Plate Original Wallpaper Suite (`2880×1800` Framed WebP)
 
-Every plate in `backgrounds/` is framed at native `2880×1800` (16:10) WebP (`-quality 86`, stripped metadata) via [`scripts/generate-wallpapers.py`](scripts/generate-wallpapers.py) with clean retro-cyber vector geometry, `PLATE 01` – `PLATE 15` headers, and the subtle `BUILT BY TECHAERIS` watermark.
+**All 15 wallpapers are original art** created specifically for **CHESTER_PUNK 2077**, framed at native `2880×1800` (16:10) WebP (`-quality 86`, stripped metadata) via [`scripts/generate-wallpapers.py`](scripts/generate-wallpapers.py) with clean retro-cyber vector geometry, `PLATE 01` – `PLATE 15` headers, and the subtle `BUILT BY TECHAERIS` watermark.
 
 | Plate | File | Title | Source / Attribution |
 | :---: | :--- | :--- | :--- |
@@ -22,11 +22,11 @@ Every plate in `backgrounds/` is framed at native `2880×1800` (16:10) WebP (`-q
 | `08 / 15` | `backgrounds/08-crawling-in-the-wires.webp` | **CRAWLING IN THE WIRES** | Original art created for CHESTER_PUNK 2077 + retro-cyber vector framing by Techaeris |
 | `09 / 15` | `backgrounds/09-one-step-closer.webp` | **ONE STEP CLOSER** | Original art created for CHESTER_PUNK 2077 + retro-cyber vector framing by Techaeris |
 | `10 / 15` | `backgrounds/10-from-zero-horizon.webp` | **FROM ZERO HORIZON** | Original art created for CHESTER_PUNK 2077 + retro-cyber vector framing by Techaeris |
-| `11 / 15` | `backgrounds/11-breaking-the-habit.webp` | **BREAKING THE HABIT** | Palette-adapted from Wallhaven (`nzpkro`, original artist retains rights) + retro-cyber vector framing by Techaeris |
+| `11 / 15` | `backgrounds/11-breaking-the-habit.webp` | **BREAKING THE HABIT** | Original art created for CHESTER_PUNK 2077 + retro-cyber vector framing by Techaeris |
 | `12 / 15` | `backgrounds/12-chess-piece-rebel.webp` | **CHESS PIECE REBEL** | Original art created for CHESTER_PUNK 2077 + retro-cyber vector framing by Techaeris |
 | `13 / 15` | `backgrounds/13-hybrid-theory-graffiti.webp` | **HYBRID THEORY GRAFFITI** | Original art created for CHESTER_PUNK 2077 + retro-cyber vector framing by Techaeris |
 | `14 / 15` | `backgrounds/14-faint-scanline.webp` | **FAINT SCANLINE** | Original art created for CHESTER_PUNK 2077 + retro-cyber vector framing by Techaeris |
-| `15 / 15` | `backgrounds/15-night-city-rebellion.webp` | **NIGHT CITY REBELLION** | Palette-adapted from Wallhaven (`6kkypq`, original artist retains rights) + retro-cyber vector framing by Techaeris |
+| `15 / 15` | `backgrounds/15-night-city-rebellion.webp` | **NIGHT CITY REBELLION** | Original art created for CHESTER_PUNK 2077 + retro-cyber vector framing by Techaeris |
 
 ## Theme Engineering & Companion Packs
 
@@ -37,4 +37,4 @@ Every plate in `backgrounds/` is framed at native `2880×1800` (16:10) WebP (`-q
 
 ## Disclaimer
 
-Non-commercial fan tribute. Not affiliated with or endorsed by Linkin Park, Warner Records, or CD PROJEKT RED. Any Wallhaven-sourced base images remain the property of their respective original artists and are excluded from the repository's MIT License.
+Non-commercial fan tribute. Not affiliated with or endorsed by Linkin Park, Warner Records, or CD PROJEKT RED. All 15 original tribute wallpapers and companion assets in this repository are released under the MIT License (see `LICENSE`).
