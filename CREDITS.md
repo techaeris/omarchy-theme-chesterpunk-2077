@@ -20,7 +20,7 @@ Every plate in `backgrounds/` is framed at native `2880×1800` (16:10) WebP (`-q
 | `10 / 15` | `backgrounds/10-from-zero-horizon.webp` | **FROM ZERO HORIZON** | Original custom-generated plate + retro-cyber vector framing by Techaeris |
 | `11 / 15` | `backgrounds/11-breaking-the-habit.webp` | **BREAKING THE HABIT** | Adapted from Wallhaven (`nzpkro`) with CHESTER_PUNK 2077 palette grading & retro-cyber framing |
 | `12 / 15` | `backgrounds/12-chess-piece-rebel.webp` | **CHESS PIECE REBEL** | Original custom-generated plate + retro-cyber vector framing by Techaeris |
-| `13 / 15` | `backgrounds/13-hybrid-theory-graffiti.webp` | **HYBRID THEORY GRAFFITI** | Adapted from Wallhaven (`0p7zmm`) with CHESTER_PUNK 2077 palette grading & retro-cyber framing |
+| `13 / 15` | `backgrounds/13-hybrid-theory-graffiti.webp` | **HYBRID THEORY GRAFFITI** | Original custom-generated plate + retro-cyber vector framing by Techaeris |
 | `14 / 15` | `backgrounds/14-faint-scanline.webp` | **FAINT SCANLINE** | Original custom-generated plate + retro-cyber vector framing by Techaeris |
 | `15 / 15` | `backgrounds/15-night-city-rebellion.webp` | **NIGHT CITY REBELLION** | Adapted from Wallhaven (`6kkypq`) with CHESTER_PUNK 2077 palette grading & retro-cyber framing |
 
