@@ -1,0 +1,53 @@
+# CHESTER_PUNK 2077 — Mako Notification Theme
+# Surface (#1B1D24), Base (#272932), Foreground (#D1C5C0),
+# Border (#343745), Muted (#8E868C), Accent (#FDF500 / #FF6E7E)
+
+# Typography & Layout
+font=JetBrainsMono Nerd Font 10.5
+anchor=top-right
+layer=overlay
+width=360
+height=140
+margin=12
+padding=14,16
+max-visible=5
+sort=-time
+markup=1
+actions=1
+icons=1
+max-icon-size=40
+format=<b>%s</b>\n%b
+
+# Surface, Sharp Geometry & Primary Accent Border
+background-color=#1B1D24EE
+text-color=#D1C5C0
+border-size=1
+border-color=#FDF500
+border-radius=0
+progress-color=over #FDF50044
+
+# Sensible Timeouts
+default-timeout=5000
+ignore-timeout=0
+
+[urgency=low]
+background-color=#1B1D24E6
+text-color=#8E868C
+border-color=#343745
+border-size=1
+default-timeout=3500
+
+[urgency=normal]
+background-color=#1B1D24EE
+text-color=#D1C5C0
+border-color=#FDF500
+border-size=1
+default-timeout=5000
+
+[urgency=high]
+background-color=#272932F5
+text-color=#D1C5C0
+border-color=#FF6E7E
+border-size=3
+default-timeout=0
+ignore-timeout=1
